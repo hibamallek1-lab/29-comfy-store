@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comfy Store</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="navbar-center">
+        <button class="sidebar-toggle" aria-label="open sidebar">
+          <i class="fas fa-bars"></i>
+        </button>
+        <a href="index.html" class="nav-logo">comfy<span>.</span></a>
+        <button class="cart-btn" aria-label="open cart">
+          <i class="fas fa-cart-plus"></i>
+          <span class="cart-item-count">0</span>
+        </button>
+      </div>
+    </nav>
+    <aside class="sidebar">
+      <button class="sidebar-close" aria-label="close sidebar">
+        <i class="fas fa-times"></i>
+      </button>
+      <ul class="sidebar-links">
+        <li><a href="index.html">home</a></li>
+        <li><a href="products.html">products</a></li>
+        <li><a href="about.html">about</a></li>
+      </ul>
+    </aside>
+    <div class="sidebar-overlay"></div>
+    <main>
+      <section class="hero">
+        <div class="hero-center">
+          <h1>rest, relax, unwind</h1>
+          <p>Embrace your choices - we do</p>
+          <a href="products.html" class="btn">shop now</a>
+        </div>
+      </section>
+      <section class="featured-products">
+        <div class="section-title">
+          <h3>featured products</h3>
+        </div>
+        <div class="products-container"></div>
+        <a href="products.html" class="btn all-products-btn">all products</a>
+      </section>
+    </main>
+    <aside class="cart">
+      <header class="cart-header">
+        <h4>your bag</h4>
+        <button class="cart-close" aria-label="close cart">
+          <i class="fas fa-times"></i>
+        </button>
+      </header>
+      <div class="cart-items"></div>
+      <footer class="cart-footer">
+        <h3>total : $ <span class="cart-total">0.00</span></h3>
+        <button class="cart-checkout">checkout</button>
+      </footer>
+    </aside>
+    <div class="cart-overlay"></div>
+    <footer class="footer">
+      <p>&copy; 2025 comfy store. all rights reserved.</p>
+    </footer>
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
